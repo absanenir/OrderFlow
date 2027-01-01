@@ -24,7 +24,24 @@
 		A100000F000000000000001A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000F000000000000001A /* SettingsView.swift */; };
 		A1000010000000000000001A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000010000000000000001A /* Assets.xcassets */; };
 		A1000020000000000000001A /* OrderFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000020000000000000001A /* OrderFlowUITests.swift */; };
+		BD0659F430E66F0C007F41D5 /* LoginPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD0659F330E66F0C007F41D5 /* LoginPage.swift */; };
+		BD0659F730E6763B007F41D5 /* LoginTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD0659F630E67630007F41D5 /* LoginTests.swift */; };
+		BD0659F930E6990A007F41D5 /* XCUIAPlication+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD0659F830E698FD007F41D5 /* XCUIAPlication+Extensions.swift */; };
+		BD065A0030E6B89F007F41D5 /* BasePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD0659FF30E6B899007F41D5 /* BasePage.swift */; };
+		BD065A0230E6B8BC007F41D5 /* BasePageProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD065A0130E6B8B8007F41D5 /* BasePageProtocol.swift */; };
+		BD065A0530E6E628007F41D5 /* BaseXCTestClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD065A0430E6E61F007F41D5 /* BaseXCTestClass.swift */; };
+		BD06898530E71EB5007F41D5 /* WebTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD06898430E71EB0007F41D5 /* WebTests.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A5000004000000000000001A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A8000000000000000000001A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A5000001000000000000001A;
+			remoteInfo = OrderFlow;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		A2000001000000000000001A /* OrderFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderFlowApp.swift; sourceTree = "<group>"; };
@@ -46,6 +63,13 @@
 		A2000011000000000000001A /* OrderFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OrderFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A2000020000000000000001A /* OrderFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderFlowUITests.swift; sourceTree = "<group>"; };
 		A2000021000000000000001A /* OrderFlowUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OrderFlowUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD0659F330E66F0C007F41D5 /* LoginPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginPage.swift; sourceTree = "<group>"; };
+		BD0659F630E67630007F41D5 /* LoginTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginTests.swift; sourceTree = "<group>"; };
+		BD0659F830E698FD007F41D5 /* XCUIAPlication+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCUIAPlication+Extensions.swift"; sourceTree = "<group>"; };
+		BD0659FF30E6B899007F41D5 /* BasePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasePage.swift; sourceTree = "<group>"; };
+		BD065A0130E6B8B8007F41D5 /* BasePageProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasePageProtocol.swift; sourceTree = "<group>"; };
+		BD065A0430E6E61F007F41D5 /* BaseXCTestClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseXCTestClass.swift; sourceTree = "<group>"; };
+		BD06898430E71EB0007F41D5 /* WebTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,12 +90,12 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A4000000000000000000001A /* Root */ = {
+		A4000000000000000000001A = {
 			isa = PBXGroup;
 			children = (
 				A4000001000000000000001A /* OrderFlow */,
-				A4000005000000000000001A /* OrderFlowUITests */,
 				A4000006000000000000001A /* Products */,
+				A4000005000000000000001A /* OrderFlowUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -125,7 +149,13 @@
 		A4000005000000000000001A /* OrderFlowUITests */ = {
 			isa = PBXGroup;
 			children = (
-				A2000020000000000000001A /* OrderFlowUITests.swift */,
+				BD065A0330E6D8F9007F41D5 /* Base */,
+				BD0659F530E66F56007F41D5 /* LaunchEnvironment */,
+				BD0659F230E66E8E007F41D5 /* Extensions */,
+				BD0659F130E66E85007F41D5 /* Helpers */,
+				BD0659F030E66E79007F41D5 /* Utilities */,
+				BD0659ED30E66E2E007F41D5 /* Pages */,
+				BD0659EE30E66E3B007F41D5 /* functionUITests */,
 			);
 			path = OrderFlowUITests;
 			sourceTree = "<group>";
@@ -137,6 +167,63 @@
 				A2000021000000000000001A /* OrderFlowUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		BD0659ED30E66E2E007F41D5 /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				BD065A0130E6B8B8007F41D5 /* BasePageProtocol.swift */,
+				BD0659FF30E6B899007F41D5 /* BasePage.swift */,
+				BD0659F330E66F0C007F41D5 /* LoginPage.swift */,
+			);
+			path = Pages;
+			sourceTree = "<group>";
+		};
+		BD0659EE30E66E3B007F41D5 /* functionUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BD06898430E71EB0007F41D5 /* WebTests.swift */,
+				BD0659F630E67630007F41D5 /* LoginTests.swift */,
+				A2000020000000000000001A /* OrderFlowUITests.swift */,
+			);
+			path = functionUITests;
+			sourceTree = "<group>";
+		};
+		BD0659F030E66E79007F41D5 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		BD0659F130E66E85007F41D5 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		BD0659F230E66E8E007F41D5 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				BD0659F830E698FD007F41D5 /* XCUIAPlication+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		BD0659F530E66F56007F41D5 /* LaunchEnvironment */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = LaunchEnvironment;
+			sourceTree = "<group>";
+		};
+		BD065A0330E6D8F9007F41D5 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				BD065A0430E6E61F007F41D5 /* BaseXCTestClass.swift */,
+			);
+			path = Base;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -260,7 +347,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BD065A0230E6B8BC007F41D5 /* BasePageProtocol.swift in Sources */,
+				BD0659F730E6763B007F41D5 /* LoginTests.swift in Sources */,
+				BD06898530E71EB5007F41D5 /* WebTests.swift in Sources */,
+				BD0659F430E66F0C007F41D5 /* LoginPage.swift in Sources */,
+				BD0659F930E6990A007F41D5 /* XCUIAPlication+Extensions.swift in Sources */,
+				BD065A0530E6E628007F41D5 /* BaseXCTestClass.swift in Sources */,
 				A1000020000000000000001A /* OrderFlowUITests.swift in Sources */,
+				BD065A0030E6B89F007F41D5 /* BasePage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -273,16 +367,6 @@
 			targetProxy = A5000004000000000000001A /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
-
-/* Begin PBXContainerItemProxy section */
-		A5000004000000000000001A /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = A8000000000000000000001A /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = A5000001000000000000001A;
-			remoteInfo = OrderFlow;
-		};
-/* End PBXContainerItemProxy section */
 
 /* Begin XCBuildConfiguration section */
 		A7100001000000000000001A /* Debug */ = {
@@ -538,7 +622,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
 	};
 	rootObject = A8000000000000000000001A /* Project object */;
 }
