@@ -69,7 +69,7 @@ struct LoginView: View {
                             if viewModel.isLoading {
                                 HStack(spacing: 10) {
                                     ProgressView()
-                                        .tintColor(.white)
+                                        .tint(.white)
                                         .accessibilityIdentifier("login_loading_indicator")
                                     Text("Signing in...")
                                         .foregroundColor(.white)
